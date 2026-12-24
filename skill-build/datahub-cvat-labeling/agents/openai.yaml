@@ -1,0 +1,7 @@
+interface:
+  display_name: "DataHub CVAT Labeling Pro"
+  short_description: "Đối chiếu ảnh, kiểm tra và lưu nhãn CVAT"
+  default_prompt: "Dùng $datahub-cvat-labeling để đối chiếu ảnh gốc, sửa và xác minh lưu từng trang của job được chỉ định, rồi dừng trước Gửi duyệt."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "DataHub Medical Labeling"
+  short_description: "Gán nhãn ảnh đơn thuốc và biểu mẫu y tế"
+  default_prompt: "Dùng $datahub-medical-labeling để gán bounding box cho ảnh tài liệu y tế theo schema hiện có, bỏ qua vùng không đọc chắc chắn và dừng trước Gửi duyệt."
+
+policy:
+  allow_implicit_invocation: true
